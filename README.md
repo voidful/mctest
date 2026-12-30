@@ -13,6 +13,8 @@ nltk
 
 Word embeddings can be used from a model file created by [word2vec](https://github.com/danielfrg/word2vec).
 
+Inspect one question and its choices in [data](data), then follow the choice order through the [parser](parse.py) and [message definition](mctest.proto). Compare the [baseline](baseline.py) and [embedding baseline](baseline-embed.py) on the same question IDs before aggregating accuracy.
+
 ## Running baseline models
 
 
